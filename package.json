@@ -1,0 +1,22 @@
+▼
+{7}
+
+▶
+dependencies:
+{1}
+description:
+"Teste pequeno do CRM para o Render"
+
+▶
+engines:
+{1}
+main:
+"server.js"
+name:
+"crm-teste-render"
+
+▶
+scripts:
+{1}
+version:
+"1.0.0"
