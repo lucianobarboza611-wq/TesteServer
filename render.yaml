@@ -1,0 +1,11 @@
+services:
+  - type: web
+    name: server-teste-luciano
+    env: node
+    buildCommand: npm install
+    startCommand: npm start
+    envVars:
+      - key: USUARIO
+        value: luciano
+      - key: SENHA
+        value: teste123
