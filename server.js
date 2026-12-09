@@ -7,7 +7,7 @@ const USUARIO = process.env.USUARIO || 'luciano';
 const SENHA = process.env.SENHA || 'teste123';
 
 app.get('/', (req, res) => {
-  res.send(`<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>CRM Teste</title>
+  res.send(`<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Servidor Teste</title>
   <style>body{font-family:Arial,sans-serif;background:#111;color:#fff;display:flex;align-items:center;justify-content:center;min-height:100vh;margin:0}form{background:#1e1e1e;padding:24px;border-radius:12px;width:300px}input,button{width:100%;padding:10px;margin-top:10px;border-radius:8px;border:1px solid #444;background:#222;color:#fff}button{background:#16a34a;border:0;font-weight:bold;cursor:pointer}</style></head>
   <body><form method="POST" action="/login"><h2>Luciano Servidor Teste</h2><p>Login para testar no Render</p><input name="usuario" placeholder="Usuário" required><input name="senha" type="password" placeholder="Senha" required><button>Entrar</button></form></body></html>`);
 });
